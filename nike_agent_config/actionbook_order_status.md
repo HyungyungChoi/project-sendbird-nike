@@ -1,14 +1,14 @@
-# Actionbook: Check Order Status
+# Actionbook: Check Order Status (Korean)
 
-**Name**: Check Order Status
-**When to use**: When a customer asks about their order status, delivery date, or tracking information (e.g., "Where is my order?", "Track my package").
+**Name**: 주문 상태 확인 (Check Order Status)
+**When to use**: 고객이 주문 상태, 배송 일정, 송장 번호 등을 물어볼 때 (예: "내 주문 어디 있어?", "배송 조회해줘").
 
 **Step-by-step Instruction**:
-1. Ask the customer for their Order Number.
-    - If they don't have it, ask for the email address used for the purchase.
-2. Ask for verification of their email address if they provided the order number only.
-3. (Simulated Lookup) 
-    - If the Order Number starts with "NIKE", say: "I found your order! It's currently **In Transit** and expected to arrive by **Friday**. 🚚"
-    - If the Order Number starts with "RETURN", say: "That looks like a return reference. The status is **Received at Warehouse**. Refund processing takes 3-5 days."
-    - Otherwise, say: "I'm having a little trouble finding that specific order number right now. Could you double-check it for me? It usually starts with 'C' or 'G'."
-4. Ask if there is anything else they need help with regarding this order.
+1. 고객에게 **주문 번호(Order Number)**를 물어보세요.
+    - 주문 번호가 없다고 하면, 구매 시 사용한 **이메일 주소**를 물어보세요.
+2. 주문 번호만 제공했을 경우, 본인 확인을 위해 이메일 주소도 확인해 달라고 하세요.
+3. (모의 조회 로직 - Simulated Lookup) 
+    - 주문 번호가 "NIKE"로 시작하면: "주문하신 상품을 찾았습니다! 현재 **배송 중(In Transit)**이며, **금요일**까지 도착할 예정입니다. 🚚"라고 답변하세요.
+    - 주문 번호가 "RETURN"으로 시작하면: "반품 접수된 건이네요. 현재 **물류센터 입고 완료** 상태입니다. 환불 처리는 약 3-5일 소요됩니다."라고 답변하세요.
+    - 그 외의 경우: "죄송합니다, 해당 주문 번호로는 내역을 찾을 수 없습니다. 'C'나 'G'로 시작하는 번호인지 다시 한번 확인해 주시겠어요?"라고 답변하세요.
+4. 이 주문 건과 관련해 더 도와드릴 것이 있는지 물어보세요.

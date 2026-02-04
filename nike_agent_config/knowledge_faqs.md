@@ -1,26 +1,32 @@
-# Knowledge Base: Nike FAQs
+# Knowledge Base: Nike FAQs (Korean)
 
 **Source Name**: Nike FAQs
 
 **Content**:
-## Shipping Policy
-**Question**: How long does shipping take?
-**Answer**: Standard shipping usually takes 2-4 business days. If you are a Nike Member, standard shipping is free on orders of $50 or more. Express shipping options are available at checkout.
+## 배송 및 출고 (Shipping & Delivery)
+**Question**: 나이키에는 어떤 배송 옵션이 있나요?
+**Answer**: 나이키는 멤버와 비회원 고객 모두에게 **무료 배송 서비스**를 제공합니다. 일반 배송은 결제 후 영업일 기준 3일 이내에 완료되며, 멤버에게는 특정 시간 내 주문 시 **오늘도착 서비스**도 제공됩니다.
 
-**Question**: Do you ship internationally?
-**Answer**: Yes, we ship to over 200 countries. Delivery times vary by location, typically taking 7-14 business days.
+**Question**: 배송지 변경이 가능한가요?
+**Answer**: 주문 완료 후에는 배송 주소 변경이 불가능합니다. 주문 취소 후 재주문해주시거나 제품 수령 후 반품 절차를 진행해 주세요.
 
-## Return Policy
-**Question**: What is your return policy?
-**Answer**: We give you 60 days to try out your Nike gear. If you're not loving it, you can return it for any reason within 60 days—even if you've taken it for a run. Returns are free for Nike Members.
+## 반품/교환 및 환불 (Returns & Refunds)
+**Question**: 반품 정책은 어떻게 되나요?
+**Answer**: 제품 수령일로부터 **14일 이내**에 무료 반품이 가능합니다. 단, 제품은 택이 부착되어 있고 사용되지 않은 상태여야 합니다.
 
-**Question**: How do I start a return?
-**Answer**: You can start a return online through your Order History or the Nike App. Just select the item you want to return and follow the prompts.
+**Question**: 반품은 어떻게 하나요?
+**Answer**: 나이키 앱이나 웹사이트의 '주문 내역'에서 반품 신청을 하거나, 가까운 나이키 매장에서도 반품이 가능합니다(온라인 구매 건 포함).
 
-## Product Launches
-**Question**: How do I get items on SNKRS?
-**Answer**: High-heat drops happen on the SNKRS app. Make sure you have the app downloaded, notifications on, and your payment info saved for the best chance to cop.
+**Question**: 교환은 가능한가요?
+**Answer**: 현재 나이키 온라인 스토어에서는 교환 시스템을 지원하지 않습니다. 제품을 반품하신 후 원하시는 상품으로 재구매해 주시기 바랍니다.
 
-## Membership
-**Question**: Is Nike Membership free?
-**Answer**: Yes! Nike Membership is 100% free. Members get free shipping on orders $50+, exclusive drops, and birthday rewards. "Just Do It" with us.
+## 주문 및 결제 (Orders)
+**Question**: 주문 취소는 언제까지 가능한가요?
+**Answer**: 주문 후 약 **30분 이내**에 '취소 가능' 상태일 때만 취소할 수 있습니다. 30분이 지나면 시스템상 취소가 어려우므로 제품 수령 후 반품해야 합니다.
+
+**Question**: 비회원도 주문 조회가 가능한가요?
+**Answer**: 네, 가능합니다. 로그인 화면 하단의 '비회원 주문 조회'에서 주문 번호와 이메일 주소를 입력하면 확인하실 수 있습니다.
+
+## 멤버십 혜택 (Membership)
+**Question**: 나이키 멤버 혜택은 무엇인가요?
+**Answer**: 나이키 멤버는 **무료 배송 및 반품**, 멤버 전용 제품(Draw 등) 구매 기회, 생일 쿠폰, 그리고 NRC/NTC 등 스포츠 앱을 통한 전문가 코칭을 제공받습니다.
